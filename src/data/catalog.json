@@ -1,0 +1,1027 @@
+{
+    "editions": [
+        [
+            "PAM",
+            "Product Inventory Management",
+            "Stock, requests, purchasing, assets and who is accountable for them.",
+            "AVAILABLE",
+            10
+        ],
+        [
+            "RAM",
+            "Retail Inventory Management",
+            "Shops, point of sale, sales, returns and fulfilment.",
+            "AVAILABLE",
+            20
+        ],
+        [
+            "TAM",
+            "Tool Inventory Management",
+            "Tools and equipment: the tool crib, check-out, custody, inspection and calibration.",
+            "AVAILABLE",
+            30
+        ]
+    ],
+    "plans": [
+        [
+            "FREE",
+            "Free",
+            "Essential operations for small teams.",
+            10
+        ],
+        [
+            "PRO",
+            "Pro",
+            "Full operational control for growing organizations.",
+            20
+        ],
+        [
+            "ENTERPRISE",
+            "Enterprise",
+            "Advanced control, integrations and governance.",
+            30
+        ]
+    ],
+    "caps": {
+        "core.organization": {
+            "name": "Organization and companies",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.users": {
+            "name": "Users and roles",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.audit": {
+            "name": "Audit trail",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.notifications": {
+            "name": "Notifications",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.documents": {
+            "name": "Documents",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.tasks": {
+            "name": "Tasks",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.discussion": {
+            "name": "Discussion",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.reports": {
+            "name": "Standard reports",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.advanced_reports": {
+            "name": "Advanced reports",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.search": {
+            "name": "Search",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.diagnostics": {
+            "name": "Operational diagnostics",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.api": {
+            "name": "API access",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.mobile": {
+            "name": "Mobile / PWA",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.offline": {
+            "name": "Limited offline",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.mfa": {
+            "name": "Multi-factor authentication",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.privacy_pack": {
+            "name": "NDPA pack: breach register with the 72-hour clock, data processing agreement, hosting disclosure",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.sso": {
+            "name": "Sign in with Google or Microsoft (single sign-on)",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.scim": {
+            "name": "User provisioning from Microsoft Entra, Okta or Google (SCIM)",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "finance.accounting_sync": {
+            "name": "Live sync with Xero or QuickBooks Online: journals, suppliers and voided entries",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "core.report_builder": {
+            "name": "Report builder: your own reports from chosen fields, filters and grouping, emailed on a schedule",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.chat": {
+            "name": "Approvals and notices in Slack and Microsoft Teams",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.team_chat": {
+            "name": "Team chat: channels, direct messages, threads, mentions, reactions and files",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.mcp": {
+            "name": "Connect AI assistants such as Claude (MCP) to ask about and act in your data",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.advanced_workflows": {
+            "name": "Workflows: when something happens, check conditions, then tell people, create tasks or comment \u2014 automatically",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.ai": {
+            "name": "The assistant: questions answered from your records by your own AI provider (Anthropic or OpenAI, with your company's key)",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.basic": {
+            "name": "Inventory",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.serial": {
+            "name": "Serial tracking",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.batch": {
+            "name": "Batch / lot tracking",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.expiry": {
+            "name": "Expiry tracking",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.transfers": {
+            "name": "Transfers",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.counts": {
+            "name": "Stock counts",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.adjustments": {
+            "name": "Adjustments",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.reservations": {
+            "name": "Reservations",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.multi_location": {
+            "name": "Multiple locations",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.picking": {
+            "name": "Pick lists and scan-to-verify",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "requests.tracking": {
+            "name": "Delivery confirmation, feedback and tracking links",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "inventory.valuation": {
+            "name": "Stock valuation (FIFO or weighted average)",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "budgets.control": {
+            "name": "Budgets that warn or block",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "finance.payables": {
+            "name": "Supplier bills, payments and journal export",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "core.branding": {
+            "name": "Your colours, browser icon and tagline",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.broadcasts": {
+            "name": "Messages to everyone in the company, a site or a department",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.custom_fields": {
+            "name": "Your own fields on assets, suppliers, employees, projects and requests",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "inventory.intercompany": {
+            "name": "Transfers between the companies of your organization",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "inventory.cycle_counts": {
+            "name": "Cycle-count plans: a few items counted at a time, the most valuable most often",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.custody_checks": {
+            "name": "Custody checks: people confirm the assets they hold",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "core.scheduled_reports": {
+            "name": "Reports emailed to you every week or month",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "core.messaging": {
+            "name": "WhatsApp and SMS notices with one-tap approvals (paid per message from the wallet)",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "assets.depreciation": {
+            "name": "Depreciation, book value and the fixed-asset register",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.tax_book": {
+            "name": "A tax book of capital allowances beside the accounts",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "grants.basic": {
+            "name": "Grants and donors: awards, what they paid for, equipment, reconciliation and transfers",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "inventory.kits": {
+            "name": "Kits: sets of items requested and issued together",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.booking": {
+            "name": "Asset bookings: a loaner pool with a calendar, approval and check-out",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.components": {
+            "name": "Components: assets fitted inside other assets",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.checkout_terms": {
+            "name": "Check-out terms signed when people confirm the assets they hold",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.contracts": {
+            "name": "Contracts, leases, insurance and software licences with renewal reminders",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.scan_location": {
+            "name": "Where an asset was scanned (with the person's permission)",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.kits": {
+            "name": "Kits that include assets, handed out and taken back together",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.contract_spend": {
+            "name": "Spend on a contract from its purchase orders and supplier bills",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "maintenance.failure_codes": {
+            "name": "Failure codes on work orders (problem, cause, action) and repeat-failure reports",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "maintenance.public_reports": {
+            "name": "A QR \"report a problem\" page anyone can use, with triage into work orders",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.fuel": {
+            "name": "Fuel and generator control: fuel against the meter, variance alerts and tank dips",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.supplier_portal": {
+            "name": "Supplier portal: suppliers quote, confirm orders and send delivery notices and invoices from a private link",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "suppliers.compliance": {
+            "name": "Supplier compliance documents with expiry, and orders held when they lapse",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.agreements": {
+            "name": "Blanket and framework agreements with call-off orders",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "finance.fx": {
+            "name": "Orders, bills and payments in other currencies with exchange rates and exchange differences",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "inventory.landed_cost": {
+            "name": "Landed cost: freight, duty and clearing added to what stock cost",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "finance.invoice_capture": {
+            "name": "Bills inbox: invoices by email, upload or the supplier portal, read into draft bills",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "budgets.commitments": {
+            "name": "Budgets that count purchase requests and open orders as committed, with committed, actual and available",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.cost_split": {
+            "name": "Split one purchase line across departments, cost centres, projects or grants",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "requests.templates": {
+            "name": "Request templates and saved baskets",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "requests.recurring": {
+            "name": "Recurring requests and purchase orders",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "approvals.routing": {
+            "name": "Approval routing by category, supplier, item type, location and amount, with parallel approvers",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.public_sector": {
+            "name": "Public-sector pack: procurement plan, procurement methods by threshold, bid opening, local content",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "requests.basic": {
+            "name": "Material requests",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "requests.approval": {
+            "name": "Request approvals",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.basic": {
+            "name": "Procurement",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "procurement.advanced": {
+            "name": "Advanced procurement: tender evaluation by a committee and reverse e-auctions on the supplier portal",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.basic": {
+            "name": "Asset register",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "assets.service": {
+            "name": "Asset servicing",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "accountability.employees": {
+            "name": "Employee accountability",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "projects.basic": {
+            "name": "Projects",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "imports.basic": {
+            "name": "Imports",
+            "edition": null,
+            "status": "AVAILABLE"
+        },
+        "pos": {
+            "name": "Point of sale: stores, tills, sales, receipts and customers",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "pos.offline": {
+            "name": "Offline POS: the till keeps selling without internet and sends the sales when it is back",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.orders": {
+            "name": "Quotes, customer orders, layaway and deposits, click-and-collect and delivery",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.pricing": {
+            "name": "Store prices, customer groups and price lists",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.promotions": {
+            "name": "Promotions and coupons",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.loyalty": {
+            "name": "Loyalty points, tiers and gift cards",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.returns": {
+            "name": "Returns and refunds",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.fulfilment": {
+            "name": "Fulfilment from another store (ship from store)",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.store_ops": {
+            "name": "Store restocking: stock levels per store, restocked from a warehouse, automatic transfers",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.repairs": {
+            "name": "After-sales: warranties recorded with each sale and found by serial number, repairs booked in, quoted, repaired and collected",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.industry_packs": {
+            "name": "Industry packs: pharmacy, grocery, fashion, electronics and hardware rules and screens",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.intelligence": {
+            "name": "Retail intelligence: the control tower, sales and margin analytics, basket analysis, demand forecast and suggested orders, the diagnostic centre",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.ecommerce": {
+            "name": "Sales channels: web shops, marketplaces and social selling \u2014 listings, stock shares, catalogue feeds and orders in",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "retail.consignment": {
+            "name": "Consignment: a supplier's goods on your shelves, paid for when sold \u2014 goods in and back, settlements and supplier bills",
+            "edition": "RAM",
+            "status": "AVAILABLE"
+        },
+        "tool.register": {
+            "name": "The tool register: tools and equipment with their class, store, documents, labels and lifecycle",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.requests": {
+            "name": "Jobs, tool requests and reservations: approvals by supervisor, stores and Quality, picking lists",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.kits": {
+            "name": "Toolboxes, kits and shadow boards: versioned templates, positions, completeness checks out and back, seals, missing-tool investigations",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.checkout": {
+            "name": "Issue and return: scan to issue against a request or at the counter, the checks that block unsafe issue, returns with condition and photos",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.custody": {
+            "name": "Custody: who holds each tool, confirmation, handovers between workers and shifts, overdue reminders, transfers between stores",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.crib": {
+            "name": "Tool stores: more than one crib, workshop, vessel or vehicle holding tools",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.inspection": {
+            "name": "Inspections: forms by kind and equipment, pass, fail, conditional hold or quarantine, corrective actions and independent review",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.calibration": {
+            "name": "Calibration: labs out and back, results against tolerances with uncertainty, verification, out-of-tolerance impact on jobs, expiry notices",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.certification": {
+            "name": "Certification: test, inspection and thorough-examination certificates with revisions, recorded and verified",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.maintenance": {
+            "name": "Maintenance: work orders on tools, breakdowns and downtime, outside repairs, usage-based plans, spare parts reserved and used in PIM, repair or replace",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.incidents": {
+            "name": "Incidents: safety incidents involving tools, containment, search logs, root cause, corrective actions and independent review before closing",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.authorisations": {
+            "name": "Authorisations: who may use which classes and types of tool, with expiry, verification by a second person and checks at issue; contractors' access dates",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "inventory.dispensers": {
+            "name": "Vending and dispensing: vending machines and dispensing cabinets that issue consumables by badge, with allowances per person and alerts",
+            "edition": "PAM",
+            "status": "AVAILABLE"
+        },
+        "tool.readers": {
+            "name": "Tag readers and smart cabinets: RFID and BLE tags, cabinets and lockers that issue and return by badge, gates that alert when a tool leaves without being issued, where each tool was last seen",
+            "edition": "TAM",
+            "status": "AVAILABLE"
+        },
+        "tool.work_orders": {
+            "name": "Work orders",
+            "edition": "TAM",
+            "status": "COMING_SOON"
+        }
+    },
+    "features": {
+        "PAM": {
+            "FREE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "requests.basic",
+                "assets.basic",
+                "inventory.picking",
+                "requests.tracking",
+                "inventory.kits",
+                "requests.templates"
+            ],
+            "PRO": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "requests.basic",
+                "assets.basic",
+                "inventory.picking",
+                "requests.tracking",
+                "inventory.kits",
+                "requests.templates",
+                "inventory.dispensers",
+                "inventory.serial",
+                "inventory.batch",
+                "inventory.expiry",
+                "inventory.transfers",
+                "inventory.reservations",
+                "inventory.multi_location",
+                "requests.approval",
+                "procurement.basic",
+                "assets.service",
+                "accountability.employees",
+                "projects.basic",
+                "imports.basic",
+                "core.diagnostics",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.advanced_reports",
+                "inventory.valuation",
+                "budgets.control",
+                "core.branding",
+                "core.broadcasts",
+                "inventory.cycle_counts",
+                "assets.custody_checks",
+                "core.scheduled_reports",
+                "core.messaging",
+                "assets.depreciation",
+                "grants.basic",
+                "assets.booking",
+                "assets.components",
+                "assets.checkout_terms",
+                "assets.contracts",
+                "assets.scan_location",
+                "assets.kits",
+                "maintenance.failure_codes",
+                "maintenance.public_reports",
+                "assets.fuel",
+                "procurement.supplier_portal",
+                "suppliers.compliance",
+                "budgets.commitments",
+                "procurement.cost_split",
+                "requests.recurring",
+                "core.sso",
+                "core.report_builder",
+                "core.chat"
+            ],
+            "ENTERPRISE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "requests.basic",
+                "assets.basic",
+                "inventory.picking",
+                "requests.tracking",
+                "inventory.kits",
+                "requests.templates",
+                "inventory.dispensers",
+                "inventory.serial",
+                "inventory.batch",
+                "inventory.expiry",
+                "inventory.transfers",
+                "inventory.reservations",
+                "inventory.multi_location",
+                "requests.approval",
+                "procurement.basic",
+                "assets.service",
+                "accountability.employees",
+                "projects.basic",
+                "imports.basic",
+                "core.diagnostics",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.advanced_reports",
+                "inventory.valuation",
+                "budgets.control",
+                "core.branding",
+                "core.broadcasts",
+                "inventory.cycle_counts",
+                "assets.custody_checks",
+                "core.scheduled_reports",
+                "core.messaging",
+                "assets.depreciation",
+                "grants.basic",
+                "assets.booking",
+                "assets.components",
+                "assets.checkout_terms",
+                "assets.contracts",
+                "assets.scan_location",
+                "assets.kits",
+                "maintenance.failure_codes",
+                "maintenance.public_reports",
+                "assets.fuel",
+                "procurement.supplier_portal",
+                "suppliers.compliance",
+                "budgets.commitments",
+                "procurement.cost_split",
+                "requests.recurring",
+                "core.sso",
+                "core.report_builder",
+                "core.chat",
+                "procurement.advanced",
+                "core.scim",
+                "finance.accounting_sync",
+                "core.mcp",
+                "core.advanced_workflows",
+                "core.ai",
+                "finance.payables",
+                "core.custom_fields",
+                "inventory.intercompany",
+                "assets.tax_book",
+                "assets.contract_spend",
+                "procurement.agreements",
+                "finance.fx",
+                "inventory.landed_cost",
+                "finance.invoice_capture",
+                "approvals.routing",
+                "procurement.public_sector"
+            ]
+        },
+        "RAM": {
+            "FREE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "pos",
+                "inventory.valuation"
+            ],
+            "PRO": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "pos",
+                "inventory.valuation",
+                "inventory.batch",
+                "inventory.expiry",
+                "inventory.transfers",
+                "inventory.multi_location",
+                "retail.orders",
+                "retail.store_ops",
+                "retail.repairs",
+                "retail.industry_packs",
+                "retail.intelligence",
+                "assets.basic",
+                "assets.service",
+                "retail.pricing",
+                "retail.promotions",
+                "retail.returns",
+                "retail.loyalty",
+                "pos.offline",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.diagnostics",
+                "core.advanced_reports",
+                "core.messaging"
+            ],
+            "ENTERPRISE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "inventory.counts",
+                "inventory.adjustments",
+                "pos",
+                "inventory.valuation",
+                "inventory.batch",
+                "inventory.expiry",
+                "inventory.transfers",
+                "inventory.multi_location",
+                "retail.orders",
+                "retail.store_ops",
+                "retail.repairs",
+                "retail.industry_packs",
+                "retail.intelligence",
+                "assets.basic",
+                "assets.service",
+                "retail.pricing",
+                "retail.promotions",
+                "retail.returns",
+                "retail.loyalty",
+                "pos.offline",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.diagnostics",
+                "core.advanced_reports",
+                "core.messaging",
+                "retail.fulfilment",
+                "retail.ecommerce",
+                "retail.consignment",
+                "core.sso",
+                "core.advanced_workflows",
+                "core.ai"
+            ]
+        },
+        "TAM": {
+            "FREE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "assets.basic",
+                "tool.register",
+                "tool.requests",
+                "tool.checkout",
+                "tool.custody",
+                "tool.kits"
+            ],
+            "PRO": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "assets.basic",
+                "tool.register",
+                "tool.requests",
+                "tool.checkout",
+                "tool.custody",
+                "tool.kits",
+                "assets.service",
+                "inventory.serial",
+                "inventory.transfers",
+                "inventory.multi_location",
+                "tool.crib",
+                "tool.inspection",
+                "tool.calibration",
+                "tool.certification",
+                "tool.maintenance",
+                "tool.incidents",
+                "tool.authorisations",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.diagnostics",
+                "core.advanced_reports",
+                "core.messaging"
+            ],
+            "ENTERPRISE": [
+                "core.organization",
+                "core.users",
+                "core.audit",
+                "core.notifications",
+                "core.documents",
+                "core.tasks",
+                "core.discussion",
+                "core.reports",
+                "core.search",
+                "core.mfa",
+                "core.privacy_pack",
+                "core.team_chat",
+                "inventory.basic",
+                "assets.basic",
+                "tool.register",
+                "tool.requests",
+                "tool.checkout",
+                "tool.custody",
+                "tool.kits",
+                "assets.service",
+                "inventory.serial",
+                "inventory.transfers",
+                "inventory.multi_location",
+                "tool.crib",
+                "tool.inspection",
+                "tool.calibration",
+                "tool.certification",
+                "tool.maintenance",
+                "tool.incidents",
+                "tool.authorisations",
+                "core.api",
+                "core.mobile",
+                "core.offline",
+                "core.diagnostics",
+                "core.advanced_reports",
+                "core.messaging",
+                "tool.work_orders",
+                "tool.readers",
+                "core.sso",
+                "core.advanced_workflows",
+                "core.ai"
+            ]
+        }
+    },
+    "limits": {
+        "FREE": {
+            "max_stores": 1,
+            "max_registers": 1,
+            "max_users": 5,
+            "max_companies": 1,
+            "max_sites": 1,
+            "max_warehouses": 1,
+            "max_products": 500,
+            "import_rows": 2000
+        },
+        "PRO": {
+            "max_stores": 10,
+            "max_registers": 30,
+            "max_users": 50,
+            "max_companies": 3,
+            "max_sites": 10,
+            "max_warehouses": 5,
+            "max_products": 25000,
+            "import_rows": 2000
+        },
+        "ENTERPRISE": {
+            "max_stores": null,
+            "max_registers": null,
+            "max_users": null,
+            "max_companies": null,
+            "max_sites": null,
+            "max_warehouses": null,
+            "max_products": null,
+            "import_rows": 2000
+        }
+    }
+}
